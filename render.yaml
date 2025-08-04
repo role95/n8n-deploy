@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: n8n-service
+    env: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: WEBHOOK_TUNNEL_URL
+        value: https://n8n-service-qac4.onrender.com
